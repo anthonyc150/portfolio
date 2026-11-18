@@ -2,6 +2,7 @@ import Image from "next/image"
 import AnimatedContent from '@/app/components/verticalAni'
 import SideNav from '@/app/components/sideNav'
 import Skills from '@/app/components/skills'
+import Project from '@/app/components/projects'
 
 
 export default function Home() {
@@ -61,6 +62,7 @@ export default function Home() {
           <div className="section-container">
             <h1 className= "font-semibold text-2xl">Projects</h1>
           </div>
+          <Project />
         </div>
       </AnimatedContent>
     </main>
